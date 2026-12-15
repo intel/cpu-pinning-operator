@@ -195,10 +195,10 @@ deadcode:
 .PHONY: lint
 lint:
 	@echo ">> golangci-lint (see .golangci.yml for the enabled set; nothing below = clean)"
-	@if GOTOOLCHAIN=$(GO_TOOLCHAIN) go run github.com/golangci/golangci-lint/v2/cmd/golangci-lint@v2.13.2 --version >/dev/null 2>&1; then \
-		GOTOOLCHAIN=$(GO_TOOLCHAIN) go run github.com/golangci/golangci-lint/v2/cmd/golangci-lint@v2.13.2 run ./... || true; \
+	@if GOTOOLCHAIN=$(GO_TOOLCHAIN) go run github.com/golangci/golangci-lint/v2/cmd/golangci-lint@v2.16.0 --version >/dev/null 2>&1; then \
+		GOTOOLCHAIN=$(GO_TOOLCHAIN) go run github.com/golangci/golangci-lint/v2/cmd/golangci-lint@v2.16.0 run ./... || true; \
 	else \
-		echo "   (golangci-lint unavailable — go install github.com/golangci/golangci-lint/v2/cmd/golangci-lint@v2.13.2, or run online once)"; \
+		echo "   (golangci-lint unavailable — go install github.com/golangci/golangci-lint/v2/cmd/golangci-lint@v2.16.0, or run online once)"; \
 	fi
 
 # Where the marker-generated RBAC/webhook baselines land. These are the CANONICAL
