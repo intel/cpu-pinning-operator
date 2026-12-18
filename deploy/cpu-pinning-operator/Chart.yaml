@@ -7,8 +7,8 @@ description: >-
   A Kubernetes operator that pins CPU cores for AI inference workloads onto
   dedicated, NUMA-aware cpusets using NRI balloons
 type: application
-version: 1.0.0
-appVersion: "1.0.0"
+version: 1.0.1
+appVersion: "1.0.1"
 keywords:
   - nri
   - balloons
